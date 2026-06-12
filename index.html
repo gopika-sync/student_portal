@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Portal</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #f4f4f4;
+      }
+
+      header {
+        background: #0077cc;
+        color: white;
+        padding: 20px;
+        text-align: center;
+      }
+
+      nav {
+        background: #005fa3;
+        padding: 10px;
+        text-align: center;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+      }
+
+      .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: 20px auto;
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 20px;
+      }
+
+      .card {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+
+      .profile img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        display: block;
+        margin: 0 auto 15px;
+      }
+
+      .profile {
+        text-align: center;
+      }
+
+      h2 {
+        margin-bottom: 15px;
+        color: #333;
+      }
+
+      ul {
+        list-style: none;
+      }
+
+      ul li {
+        padding: 10px;
+        border-bottom: 1px solid #ddd;
+      }
+
+      .announcement {
+        background: #fff3cd;
+        padding: 10px;
+        margin-bottom: 10px;
+        border-left: 4px solid #ffc107;
+      }
+
+      footer {
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+      }
+
+      @media (max-width: 768px) {
+        .container {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Student Portal</h1>
+      <p>Welcome to the Student Management System</p>
+    </header>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Courses</a>
+      <a href="#">Attendance</a>
+      <a href="#">Results</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+      <!-- Profile Section -->
+      <div class="card profile">
+        <img src="https://via.placeholder.com/120" alt="Student Photo" />
+
+        <h2>John Doe</h2>
+        <p><strong>ID:</strong> STU001</p>
+        <p><strong>Department:</strong> Computer Science</p>
+        <p><strong>Year:</strong> 3rd Year</p>
+      </div>
+
+      <!-- Main Content -->
+      <div>
+        <div class="card">
+          <h2>My Courses</h2>
+          <ul>
+            <li>Web Development</li>
+            <li>Database Management Systems</li>
+            <li>Data Structures</li>
+            <li>Computer Networks</li>
+            <li>Operating Systems</li>
+          </ul>
+        </div>
+
+        <br />
+
+        <div class="card">
+          <h2>Announcements</h2>
+
+          <div class="announcement">
+            Mid-semester exams start from 15th July.
+          </div>
+
+          <div class="announcement">
+            Assignment submission deadline: 10th July.
+          </div>
+
+          <div class="announcement">
+            Annual Tech Fest registrations are now open.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Student Portal. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
